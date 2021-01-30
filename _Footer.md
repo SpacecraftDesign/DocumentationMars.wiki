@@ -1,8 +1,35 @@
+Jan 29th
+
+blank 
+
+Jan 27th
+
+Asked Marcus clarifying questions about what exactly team assignment 2 was about
+-Making a quad chart for proposed mars surface mission to deliver payload + basic science.
+
+We have 25kg lander with 10kg science, with remaining 15kg
+-power
+  -batteries
+  -RTTM: hold temp + trickle charge
+  -Solar cells
+-coms
+  -MRO
+-secondary science
+  -T/P see if Mems works
+  -cell phone cam sized camera
+-structure
+  -Al
+-computers
+  -rad hard
+-EDL
+  -drogues + airbag, low B*
+      -robust, see structures
+
 Jan 22
   
 Introduced ourselves
-    Names, year, etc. Standard icebreak
-Set-up google slide for quadchart
+    Names, year, etc. Standard icebreaker
+Set-up google slide for quad chart
 
 TODO:
 Finish quad chart
