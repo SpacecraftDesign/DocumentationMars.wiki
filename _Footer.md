@@ -1,6 +1,6 @@
 Jan 29th
 
-blank 
+https://docs.google.com/document/d/173BOqdzFacMA5WVV556DOM0_35nZIDfJzGWPbH86T4Y/edit
 
 Jan 27th
 
