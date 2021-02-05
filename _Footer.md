@@ -1,3 +1,7 @@
+Feb 3
+
+https://docs.google.com/document/d/1oqGABL_EL1giw-64eUxh2QVaK2IImVcJH0XW74robTc/edit
+
 Jan 29th
 
 https://docs.google.com/document/d/173BOqdzFacMA5WVV556DOM0_35nZIDfJzGWPbH86T4Y/edit
