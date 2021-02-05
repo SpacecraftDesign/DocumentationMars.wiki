@@ -1,3 +1,7 @@
+Feb 4
+
+Worked on quad chart
+
 Feb 3
 
 https://docs.google.com/document/d/1oqGABL_EL1giw-64eUxh2QVaK2IImVcJH0XW74robTc/edit
