@@ -6,11 +6,29 @@ Mar 11
 
 -Remembered meeting minutes are a thing
 
+Mar 5
+
+Met with Karthik to go over Quad 4 before turn-in
+
+
+
+Mar 4
+
+Constructed systems layout diagrams for spacecraft (with and without nuclear power sources)
+
+Organized existing components of quad chart
+
+Mar 3
+
+Quickly discussed objectives for quad chart
+
+Divided tasks for tomorrow's meeting
+
 Feb 22
 
 Assembled/organized elements of quad chart
 
-Consulted with Marcus/TAs on quad chart elements before turn-in
+Email Marcus with our Quad 3 to confirm answers before turn-in
 
 Feb 19
 
