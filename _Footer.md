@@ -1,19 +1,27 @@
 Mar 11
 
 -Worked on final presentation
+
 -Set-up meeting with Marcus
+
 -Remembered meeting minutes are a thing
 
 Feb 22
+
 Assembled/organized elements of quad chart
+
 Consulted with Marcus/TAs on quad chart elements before turn-in
 
 Feb 19
+
 Solidified link budget equation
+
 Calculated link margins and formed table with values
 
 Feb 17
+
 Worked on calculating link budget equation components
+
 Still need to get transmitter/receiver antenna gains
 
 Feb 4
