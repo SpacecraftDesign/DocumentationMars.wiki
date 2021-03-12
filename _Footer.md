@@ -44,7 +44,7 @@ Still need to get transmitter/receiver antenna gains
 
 Feb 4
 
-Worked on quad chart
+Constructed and finalized Quad 2 for turn-in
 
 Feb 3
 
