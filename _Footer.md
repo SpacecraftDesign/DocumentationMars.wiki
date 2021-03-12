@@ -1,3 +1,9 @@
+Mar 11
+
+-Worked on final presentation
+-Set-up meeting with Marcus
+-Remembered meeting minutes are a thing
+
 Feb 4
 
 Worked on quad chart
