@@ -4,6 +4,9 @@ Mar 11
 -Set-up meeting with Marcus
 -Remembered meeting minutes are a thing
 
+Feb 17
+Worked on quad chart
+
 Feb 4
 
 Worked on quad chart
